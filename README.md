@@ -43,11 +43,7 @@ This app automates that cycle — tracking work sessions, initiating breaks, and
 
 ## ⚙ Installation & Setup
 
-1. **Clone this repository:**
-   ```bash
-   git clone https://github.com/<your-username>/pomodoro-timer.git
-   cd pomodoro-timer
-   ```
+1. **Clone this repository.**
 
 2. **Run the application:**
    ```bash
